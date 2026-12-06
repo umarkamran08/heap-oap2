@@ -5,8 +5,8 @@ import OrderSearch from "../components/interact/webmcp/OrderSearch.vue";
 </script>
 
 <template>
-  <!-- HARNESS: runtime-url -> harness runtime 8130, quickstart agent on 8131 -->
-  <CopilotKitProvider runtime-url="http://localhost:8130/api/copilotkit">
+  <!-- HARNESS: runtime-url -> harness runtime 8130, quickstart agent on 8131; :defaultWebMCPTools="true" from the page's App.vue ("Expose every tool") -->
+  <CopilotKitProvider runtime-url="http://localhost:8130/api/copilotkit" :defaultWebMCPTools="true">
     <OrderSearch />
     <CopilotChat />
   </CopilotKitProvider>

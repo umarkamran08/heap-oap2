@@ -91,7 +91,7 @@ Mount the agent wrapped in that subclass,
 `OpenAIAgentsAgent`. The page then sees the document grow token by token, and
 the tool's own `STATE_SNAPSHOT` settles it once the call runs.
 
-The backend pattern is always the same: map one streaming tool argument to one shared-state key. Middleware-backed frameworks usually expose this as a declarative mapping. Direct SDK adapters do the same work in their streaming loop by parsing partial tool arguments and emitting `STATE_SNAPSHOT` whenever the mapped value changes. When the LLM streams that argument, CopilotKit writes every partial value into shared state before the tool finishes executing. The sample below is the LangGraph (Python) version.
+The backend pattern is always the same: map one streaming tool argument to one shared-state key. Middleware-backed frameworks usually expose this as a declarative mapping. Direct SDK adapters do the same work in their streaming loop by parsing partial tool arguments and emitting `STATE_SNAPSHOT` whenever the mapped value changes. When the LLM streams that argument, CopilotKit writes every partial value into shared state before the tool finishes executing. The sample below is the LangChain (Python) version.
 
 ```python title="src/demo_agents/shared_state_streaming.py"
 def _document_so_far(arguments: str) -> str | None:

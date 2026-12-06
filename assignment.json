@@ -771,7 +771,9 @@
    "docPath": "webmcp",
    "reachable": "sidebar",
    "status": "✅",
-   "findings": [],
+   "findings": [
+    10
+   ],
    "notes": [],
    "block": null,
    "links": [

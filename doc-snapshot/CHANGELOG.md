@@ -73,4 +73,11 @@
 
 ## 2026-12-04 ()
 
+## 2026-12-06 (webmcp, shared-state, shared-state/agent-readonly, shared-state/streaming, inspector)
+
+- shared-state/agent-readonly: LOW prose (+1 / -1)
+- shared-state: LOW prose (+1 / -1)
+- webmcp: HIGH code, structure (+111 / -28)
+- shared-state/streaming: LOW prose (+1 / -1)
+
 - (root): LOW prose (+1 / -1)

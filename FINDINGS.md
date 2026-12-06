@@ -32,7 +32,7 @@ Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2 (npm latest), @ag-ui/c
 
 ## Minor notes
 
-- **#10** WebMCP: `searchOrders()` (the reader's own app function) is never defined; stubbed in the harness.
+- **#10** WebMCP: `searchOrders()` (the reader's own app function) is never defined; stubbed in the harness. "Keep one tool private" shows React code on the Vue page (`DeleteOrder.tsx`, `@copilotkit/react-core/v2`); the text says the option is the same for Vue `useFrontendTool`.
 - **#11** Sub-agents (minor part): `demo_agents._common` (`MODEL`, `chat_settings`) is never shown.
 - **#9** HITL Overview: `hitl.py` imports `demo_agents._common` (never shown), and its prompt names a `book_call` tool while the Vue tool is `schedule_meeting`. The page's `TimePickerCard.vue` now renders and booking completes.
 - **#12** Prebuilt Components / Threads Drawer: `agent-id` "my-agent" / "support" that nothing registers. Prebuilt Components' new `useConfigureSuggestions` snippet showed no suggestion chips in the chat in two local probes (2026-11-24).
@@ -45,7 +45,7 @@ Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2 (npm latest), @ag-ui/c
 - **#21** State Streaming: `shared_state_streaming_agent` wrapped by `DocumentStreamingAgent` is never shown.
 - **#22** Governed Actions: no agent shown; `handleApproval` calls `executeSideEffect`, never defined.
 - **#23** All pages: `runtime-url="/api/copilotkit"` 404s on Vite (no proxy shown).
-- **#24** Shared State / State Streaming: the OpenAI Agents streaming sample is introduced as "The sample below is the LangGraph (Python) version."; Sub-agents talks about "the Built-in Agent example" and "the LangGraph excerpt above".
+- **#24** Shared State / State Streaming: the OpenAI Agents streaming sample is introduced as "The sample below is the LangChain (Python) version."; Sub-agents talks about "the Built-in Agent example" and "the LangGraph excerpt above".
 - **#25** useInterrupt / Headless interrupts: the banner now says "Use `useHumanInTheLoop` on this framework", while the HITL Overview shows a `needs_approval=True` tool ending the run "with an interrupt for that call, which `useInterrupt` renders".
 
 ## Build-only
