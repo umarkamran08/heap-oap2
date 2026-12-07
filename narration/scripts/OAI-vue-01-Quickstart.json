@@ -3,19 +3,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so I'm on the Vue quickstart for OpenAI Agents, and there's a problem I want to show."
+   "text": "Ok so I'm on the Vue quickstart for OpenAI Agents, and, umm, there's a problem on it I want to show you."
   },
   {
    "at": "evidence",
-   "text": "Umm, the page only sets up the built-in agent, and then tells you not to use it if you already have one."
+   "text": "So the page only sets up the built-in agent, and then this callout says, umm, don't use it if you already have an agent of your own."
   },
   {
    "at": "evidence#2",
-   "text": "And for the wiring it sends you to your framework's quickstart, which is, uh, this same page."
+   "text": "And for the actual wiring it tells you to use your framework's quickstart, which is, uh, this same page, so there's nowhere to go."
   },
   {
    "at": "ide",
-   "text": "So this is my app, everything in it is straight from the page."
+   "text": "So this is my app, and everything in it is copied straight from the page."
+  },
+  {
+   "at": "+",
+   "text": "There's the server file with the built-in agent, umm, then main dot ts, and the little Vue component with the chat."
   },
   {
    "at": "demo",
@@ -23,23 +27,27 @@
   },
   {
    "at": "action",
-   "text": "I'm just asking what the app can do."
+   "text": "I'm just asking it what the app can do, umm, in one sentence."
   },
   {
    "at": "sent",
    "text": "Ok, it's working on it."
   },
   {
+   "at": "waiting",
+   "text": "Hmm, taking a second."
+  },
+  {
    "at": "result",
-   "text": "And it does answer, but that's CopilotKit's own agent talking, not an OpenAI Agents one."
+   "text": "And it does answer, but, uh, that's CopilotKit's own agent talking to the model, not an OpenAI Agents agent."
   },
   {
    "at": "notepad",
-   "text": "So the quickstart never actually hooks up an OpenAI Agents agent, there's no Python side at all."
+   "text": "So the quickstart never actually hooks up an OpenAI Agents agent. There's no HTTP agent, no Python agent, nothing on the Python side at all."
   },
   {
    "at": "+",
-   "text": "So yeah, that needs looking at."
+   "text": "So yeah, that needs looking at, please take a look."
   }
  ],
  "page": "quickstart"

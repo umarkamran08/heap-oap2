@@ -36,7 +36,7 @@ export const PAGES_GENUI: PageDefinition[] = [
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'state-rendering', name: 'State Rendering (Vue)', videoName: 'StateRendering', videoFile: '15-StateRendering',
+    id: 'state-rendering', findingFlow: 'v2' /* v2 rollout 2026-12-07, AUTORECORDER §2c */, name: 'State Rendering (Vue)', videoName: 'StateRendering', videoFile: '15-StateRendering',
     docPath: 'generative-ui/state-rendering', route: '/state-rendering',
     ideFile: `${G}/state-rendering/components/ResearchProgress.vue`, startLine: 1, endLine: 22,
     extraTabs: [

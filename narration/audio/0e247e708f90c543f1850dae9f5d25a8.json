@@ -1,0 +1,9 @@
+{
+ "text": "So the page only gives the Vue canvas and no agent, it just links shared state, and that agent only has set notes, so nothing ever writes the items.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.031,
+ "file": "0e247e708f90c543f1850dae9f5d25a8.mp3",
+ "clip": "OAI-vue-23-SharedStateRendering",
+ "at": "notepad"
+}

@@ -1,0 +1,9 @@
+{
+ "text": "So the Vue component reads status, draft, completed and total, but the agent only writes document, so nothing matches. And the page never shows the agent it wraps either.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.771,
+ "file": "8a11932e2266ea70d099740cfd565441.mp3",
+ "clip": "OAI-vue-15-StateRendering",
+ "at": "notepad"
+}

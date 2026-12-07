@@ -3,15 +3,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, this is the render agent state in your app page, Vue with OpenAI Agents, and I'm flagging an issue on it."
+   "text": "Ok, this is the render agent state in your app page, Vue with OpenAI Agents, and, umm, I'm flagging an issue on it."
   },
   {
    "at": "evidence",
-   "text": "So the page says, umm, ask the agent to mark the prototype item as done."
+   "text": "So the page says, umm, ask the agent to mark the prototype item as done, and the canvas should update, but there's no agent here that writes the items."
   },
   {
    "at": "ide",
-   "text": "Here's my project, the canvas code is the doc's."
+   "text": "Here's my project, the canvas code is the doc's, umm, copied straight in."
+  },
+  {
+   "at": "+",
+   "text": "And this is the little page that mounts it, uh, also from the doc."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -19,19 +27,23 @@
   },
   {
    "at": "action",
-   "text": "I'm asking it to mark the prototype item done, like the page says."
+   "text": "I'm asking it to mark the prototype item done, umm, just like the page says."
   },
   {
    "at": "sent",
    "text": "Ok, it's thinking."
   },
   {
+   "at": "waiting",
+   "text": "Hmm, taking a bit."
+  },
+  {
    "at": "result",
-   "text": "It says it's done, but, uh, the canvas doesn't change at all."
+   "text": "And it says it can't update the list, uh, the prototype item stays not done on the canvas."
   },
   {
    "at": "notepad",
-   "text": "The page only gives the Vue canvas, and the agent it points to only writes notes, nothing updates the items."
+   "text": "So the page only gives the Vue canvas and no agent, it just links shared state, and that agent only has set notes, so nothing ever writes the items."
   },
   {
    "at": "+",
