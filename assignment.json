@@ -949,7 +949,8 @@
      "agent_config.py also uses MODEL and chat_settings from demo_agents._common,only in the linked showcase repo",
      "so a vue reader has no frontend to build from the page"
     ]
-   }
+   },
+   "excluded": "owner 2026-12-08: not filmed or reported (removed from the team doc)"
   }
  ]
 }
