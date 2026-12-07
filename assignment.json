@@ -142,7 +142,7 @@
     1
    ],
    "notes": [
-    "Issue: only sets up BuiltInAgent, never connects an OpenAI Agents agent; callout links back to itself."
+    "Issue: only sets up BuiltInAgent, never connects an OpenAI Agents agent; callout sends readers to 'your framework's quickstart' (no link), which is this page."
    ],
    "block": null,
    "links": [
@@ -561,7 +561,7 @@
     26
    ],
    "notes": [
-    "Issue: agent says the item is marked done, canvas never changes; no agent writes items."
+    "Issue: agent can't mark the item done (no shown agent writes items); canvas never changes."
    ],
    "block": null,
    "links": [
@@ -589,8 +589,8 @@
     ],
     "note": [
      "page says ask the agent to mark the prototype item done and data-done flips to true on the canvas",
-     "agent replies it marked build a prototype as done but the canvas never changes,data-done stays false",
-     "page only shows the vue canvas,for the agent it just says the same agent and links shared state",
+     "agent says it cant update the list,build a prototype stays not done,data-done stays false",
+     "page only shows the vue canvas,no agent at all,it just links shared state",
      "that agent only has set_notes,nothing writes items so the canvas cant update"
     ]
    }
@@ -805,7 +805,7 @@
     11
    ],
    "notes": [
-    "Issue: delegation log is the main feature, but the page gives no Vue code for it."
+    "Issue: no Vue code for the delegation log (the main feature); Code tab frontend is React only."
    ],
    "block": null,
    "links": [
@@ -834,7 +834,7 @@
     "note": [
      "subagents page says the supervisor delegates and the ui shows a live delegation log",
      "the log section is just two sentences,no vue code",
-     "only the python agent is given,nothing renders the delegations slot",
+     "code tab frontend is react only,no vue code renders the delegations slot",
      "so the main part of the page cant be built from the doc"
     ]
    }
@@ -913,7 +913,7 @@
     5
    ],
    "notes": [
-    "Issue: no Vue frontend (Code tab is React only), _common not shown."
+    "Issue: no Vue frontend (Code tab is React only); _common only in the linked showcase repo."
    ],
    "block": null,
    "links": [
@@ -940,13 +940,13 @@
      },
      {
       "text": "model=MODEL,",
-      "caption": "MODEL and chat_settings come from demo_agents._common, never shown"
+      "caption": "MODEL and chat_settings come from demo_agents._common, only in the linked showcase repo"
      }
     ],
     "note": [
      "page says the ui publishes tone expertise and length with useagentcontext and the agent follows it",
      "theres no vue code for that,the code tab only has react page.tsx and use-agent-config.ts",
-     "agent_config.py also uses MODEL and chat_settings from demo_agents._common which is never shown",
+     "agent_config.py also uses MODEL and chat_settings from demo_agents._common,only in the linked showcase repo",
      "so a vue reader has no frontend to build from the page"
     ]
    }

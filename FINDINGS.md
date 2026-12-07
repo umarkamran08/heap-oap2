@@ -7,13 +7,13 @@ Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest, CI 2026-1
 
 ### [Quickstart](https://docs.copilotkit.ai/vue/openai-agents-python)
 **#1 The Vue quickstart never connects an OpenAI Agents SDK agent.**
-- **Doc:** the page (`/vue/openai-agents-python`) is the generic Vue quickstart: `server.ts` registers `default: new BuiltInAgent({ model: "openai:gpt-6-luna", ... })`. Its callout says "Already have an agent? Do not use BuiltInAgent ... use your framework's quickstart for the runtime wiring so it registers your agent instead" (no link), but this page is the sidebar's Quickstart for OpenAI Agents SDK in the Vue docs. No `HttpAgent`, no Python `Agent` / `ag_ui_openai_agents` endpoint anywhere on the page.
+- **Doc:** the page (`/vue/openai-agents-python`) is the generic Vue quickstart: `server.ts` registers `default: new BuiltInAgent({ model: "openai:gpt-6-luna", ... })`. Its callout says "Already have an agent? Do not use BuiltInAgent ... use your framework's quickstart for the runtime wiring so it registers your agent instead": it sends readers to 'your framework's quickstart' (no link), which is this page, the sidebar's Quickstart for OpenAI Agents SDK in the Vue docs. No `HttpAgent`, no Python `Agent` / `ag_ui_openai_agents` endpoint anywhere on the page.
 - **Result:** following the page gives a Vue chat that talks to CopilotKit's own BuiltInAgent (it replies), never to an OpenAI Agents SDK agent. **Confirmed by harness:** every other page runs on `my-copilot-app/server.openai.ts` (`HttpAgent` to the React quickstart's `main.py`: `OpenAIAgentsAgent` + `add_openai_agents_fastapi_endpoint`), which the reader would have to work out alone.
 
 ### [Agent Config](https://docs.copilotkit.ai/vue/openai-agents-python/agent-config)
-**#5 No Vue frontend; agent needs an unshown `_common` module.**
-- **Doc:** "The page publishes its typed config with useAgentContext…"; the Code tab is React only (`@copilotkit/react-core/v2`, `use-agent-config.ts`); `agent_config.py` uses `model=MODEL, model_settings=chat_settings()` from `demo_agents._common`.
-- **Result:** nothing to build in Vue, and the agent file doesn't import. **Confirmed by harness:** a Vue `useAgentContext` + stand-in `MODEL`/`chat_settings` replies.
+**#5 No Vue frontend; the agent's `_common` module is only in the linked showcase repo.**
+- **Doc:** "The page publishes its typed config with useAgentContext…"; the Code tab is React only (`@copilotkit/react-core/v2`, `use-agent-config.ts`); `agent_config.py` uses `model=MODEL, model_settings=chat_settings()` from `demo_agents._common`, which is not on the page (only in the linked showcase repo, `src/demo_agents/_common.py`).
+- **Result:** nothing to build in Vue. **Confirmed by harness:** a Vue `useAgentContext` + stand-in `MODEL`/`chat_settings` replies.
 
 ### [State Rendering](https://docs.copilotkit.ai/vue/openai-agents-python/generative-ui/state-rendering)
 **#6 The UI reads state keys the agent never writes.**
@@ -22,18 +22,18 @@ Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest, CI 2026-1
 
 ### [Sub-agents](https://docs.copilotkit.ai/vue/openai-agents-python/multi-agent/subagents)
 **#11 The delegation log, the page's main feature, has no frontend code.**
-- **Doc:** subtitle "Decompose work across multiple specialized agents with a visible delegation log."; under "Rendering a live delegation log": "On the frontend, the delegation log is a reactive render of the `delegations` slot." (no code follows, no Vue snippet anywhere on the page).
+- **Doc:** subtitle "Decompose work across multiple specialized agents with a visible delegation log."; under "Rendering a live delegation log": "On the frontend, the delegation log is a reactive render of the `delegations` slot." No Vue code anywhere on the page; the Code tab frontend is React only (`page.tsx`, `delegation-log.tsx`).
 - **Result:** the supervisor replies in chat, but no delegation log shows; a Vue reader has nothing to render it with (owner 2026-11-23: main feature, ❌).
 
 ### [Render agent state in your app](https://docs.copilotkit.ai/vue/openai-agents-python/shared-state/rendering-in-app)
 **#26 Asking the agent to mark an item done never changes the canvas.**
-**Doc:** "Ask the agent to mark the prototype item as done. The item's `data-done` changes to `true` on the canvas without a page reload." The page shows only the Vue canvas; for the agent it says "the same agent" and links Shared State.
-**Result:** with the Shared State page's agent (HARNESS wiring, 8136), the agent replies "I have marked the "Build a prototype" item as done", but `data-done` on "Build a prototype" stays `false` (2 of 2 runs, 2026-11-24). The Shared State agent only has a `set_notes` tool writing `notes`; no agent on either page writes the canvas's `items`.
+**Doc:** "Ask the agent to mark the prototype item as done. The item's `data-done` changes to `true` on the canvas without a page reload." The page shows only the Vue canvas and no agent; it links Shared State.
+**Result:** with the Shared State page's agent (HARNESS wiring, 8136), the agent can't mark the item done (CI 2026-12-07: "I can't update the project list directly here. The prototype item is still marked as not done."), and `data-done` on "Build a prototype" stays `false`. The Shared State agent only has a `set_notes` tool writing `notes`; no shown agent writes the canvas's `items`.
 
 ## Minor notes
 
 - **#10** WebMCP: `searchOrders()` (the reader's own app function) is never defined; stubbed in the harness. "Keep one tool private" shows React code on the Vue page (`DeleteOrder.tsx`, `@copilotkit/react-core/v2`); the text says the option is the same for Vue `useFrontendTool`.
-- **#11** Sub-agents (minor part): `demo_agents._common` (`MODEL`, `chat_settings`) is never shown.
+- **#11** Sub-agents (minor part): `demo_agents._common` (`MODEL`, `chat_settings`) is not on the page, only in the linked showcase repo.
 - **#9** HITL Overview: `hitl.py` imports `demo_agents._common` (never shown), and its prompt names a `book_call` tool while the Vue tool is `schedule_meeting`. The page's `TimePickerCard.vue` now renders and booking completes.
 - **#12** Prebuilt Components / Threads Drawer: `agent-id` "my-agent" / "support" that nothing registers. Prebuilt Components' new `useConfigureSuggestions` snippet showed no suggestion chips in the chat in two local probes (2026-11-24).
 - **#13** Slots: two different snippets are both titled `SupportChat.vue`.
