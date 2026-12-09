@@ -19,7 +19,7 @@ Docs QA harness for CopilotKit + OpenAI Agents SDK (Python) (vue): https://docs.
 
 ## This repo
 
-- GitHub: `MMMustafakamran/heap-oap2` (branch `main`).
+- GitHub: `umarkamran08/heap-oap2` (branch `main`).
 - Ports (never 3000 / 8000):
   - **5130**: frontend (Vite)
   - **8130**: runtime (my-copilot-app/server.openai.ts, one runtime per path prefix)
