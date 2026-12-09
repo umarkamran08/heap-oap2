@@ -1,7 +1,7 @@
 # FINDINGS — OpenAIAgents-Vue
 
 Open doc defects found implementing https://docs.copilotkit.ai/vue/openai-agents-python (Vue frontend + OpenAI Agents SDK Python backend).
-Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest, CI 2026-12-07), @ag-ui/client 1.0.5, vue 3.5.47, vite 8.4.1; openai-agents 0.26.2, ag-ui-openai-agents 0.2.0, fastapi 0.165.2, uvicorn 0.55.0; Python 3.13.15, Node 26.7.0, npm 12.0.2; Microsoft Windows 11 Pro. Docs: https://docs.copilotkit.ai/vue/openai-agents-python (snapshot 2026-11-29).
+Stack: @copilotkit/vue 1.92.0, @copilotkit/runtime 1.92.0 (npm latest, CI 2026-12-09), @ag-ui/client 1.0.5, vue 3.5.47, vite 8.4.2; openai-agents 0.26.2, ag-ui-openai-agents 0.2.0, fastapi 0.166.0, uvicorn 0.56.0; Python 3.13.15, Node 26.7.0, npm 12.0.2; Microsoft Windows 11 Pro. Docs: https://docs.copilotkit.ai/vue/openai-agents-python (snapshot 2026-11-29).
 
 ## Dev blockers
 
