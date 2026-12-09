@@ -1,6 +1,6 @@
 {
  "root": "vue/openai-agents-python",
- "savedAt": "2026-12-06",
+ "savedAt": "2026-12-09",
  "pages": {
   "/vue/openai-agents-python/prebuilt-components": [],
   "/vue/openai-agents-python/custom-look-and-feel/headless-ui": [],
@@ -89,6 +89,7 @@
    "/vue/openai-agents-python/backend/runtime-endpoints",
    "/vue/openai-agents-python/frontend-tools",
    "/vue/openai-agents-python/headless-threads",
+   "/vue/openai-agents-python/intelligence/learned-skills",
    "/vue/openai-agents-python/intelligence/overview",
    "/vue/openai-agents-python/intelligence/quickstart",
    "/vue/openai-agents-python/learning",

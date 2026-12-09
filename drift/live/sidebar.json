@@ -42,6 +42,16 @@
    "group": "Other > Troubleshooting"
   },
   {
+   "url": "/vue/openai-agents-python/prebuilt-components/copilot-threads-drawer",
+   "name": "Threads Drawer",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/vue/openai-agents-python/headless-threads",
+   "name": "Headless Threads",
+   "group": "Basics > Threads"
+  },
+  {
    "url": "/vue/openai-agents-python/prebuilt-components",
    "name": "Prebuilt Components",
    "group": "Basics > Chat"
@@ -55,16 +65,6 @@
    "url": "/vue/openai-agents-python/custom-look-and-feel/headless-ui",
    "name": "Fully Headless UI",
    "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/vue/openai-agents-python/prebuilt-components/copilot-threads-drawer",
-   "name": "Threads Drawer",
-   "group": "Basics > Threads"
-  },
-  {
-   "url": "/vue/openai-agents-python/headless-threads",
-   "name": "Headless Threads",
-   "group": "Basics > Threads"
   },
   {
    "url": "/vue/openai-agents-python/generative-ui/tool-based",

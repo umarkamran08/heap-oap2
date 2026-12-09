@@ -32,7 +32,7 @@ Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest, CI 2026-1
 
 ## Minor notes
 
-- **#10** WebMCP: `searchOrders()` (the reader's own app function) is never defined; stubbed in the harness. "Keep one tool private" shows React code on the Vue page (`DeleteOrder.tsx`, `@copilotkit/react-core/v2`); the text says the option is the same for Vue `useFrontendTool`.
+- **#10** WebMCP: `searchOrders()` (the reader's own app function) is never defined; stubbed in the harness. The `webmcp: false` snippet under "Expose every tool" is an untitled `tsx` fence (no Vue wrapper, no imports); minor.
 - **#11** Sub-agents (minor part): `demo_agents._common` (`MODEL`, `chat_settings`) is not on the page, only in the linked showcase repo.
 - **#9** HITL Overview: `hitl.py` imports `demo_agents._common` (never shown), and its prompt names a `book_call` tool while the Vue tool is `schedule_meeting`. The page's `TimePickerCard.vue` now renders and booking completes.
 - **#12** Prebuilt Components / Threads Drawer: `agent-id` "my-agent" / "support" that nothing registers. Prebuilt Components' new `useConfigureSuggestions` snippet showed no suggestion chips in the chat in two local probes (2026-11-24).
