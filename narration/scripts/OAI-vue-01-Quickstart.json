@@ -1,53 +1,19 @@
 {
  "clip": "OAI-vue-01-Quickstart",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so I'm on the Vue quickstart for OpenAI Agents, and, umm, there's a problem on it I want to show you."
+   "text": "I'm on the Vue quickstart for OpenAI Agents, and I'm reporting an issue with it."
   },
   {
    "at": "evidence",
-   "text": "So the page only sets up the built-in agent, and then this callout says, umm, don't use it if you already have an agent of your own."
-  },
-  {
-   "at": "evidence#2",
-   "text": "And for the actual wiring it tells you to use your framework's quickstart, which is, uh, this same page, so there's nowhere to go."
-  },
-  {
-   "at": "ide",
-   "text": "So this is my app, and everything in it is copied straight from the page."
+   "text": "This snippet uses the built-in agent, uh, it's not the OpenAI Agents one."
   },
   {
    "at": "+",
-   "text": "There's the server file with the built-in agent, umm, then main dot ts, and the little Vue component with the chat."
-  },
-  {
-   "at": "demo",
-   "text": "Alright, let's give it a go."
-  },
-  {
-   "at": "action",
-   "text": "I'm just asking it what the app can do, umm, in one sentence."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's working on it."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a second."
-  },
-  {
-   "at": "result",
-   "text": "And it does answer, but, uh, that's CopilotKit's own agent talking to the model, not an OpenAI Agents agent."
-  },
-  {
-   "at": "notepad",
-   "text": "So the quickstart never actually hooks up an OpenAI Agents agent. There's no HTTP agent, no Python agent, nothing on the Python side at all."
-  },
-  {
-   "at": "+",
-   "text": "So yeah, that needs looking at, please take a look."
+   "text": "So please add the OpenAI Agents setup. Thank you."
   }
  ],
  "page": "quickstart"

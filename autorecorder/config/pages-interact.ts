@@ -81,7 +81,7 @@ export const PAGES_INTERACT: PageDefinition[] = [
     waitAfterPromptMs: 5000,
   },
   {
-    id: 'subagents', shape: 'doc', findingFlow: 'v2' /* v2 run 2 2026-12-08, AUTORECORDER §2c item 6 */, name: 'Sub-Agents (Vue)', videoName: 'SubAgents', videoFile: '29-SubAgents',
+    id: 'subagents', look: 'b', shape: 'doc', findingFlow: 'v2' /* v2 run 2 2026-12-08, AUTORECORDER §2c item 6 */, name: 'Sub-Agents (Vue)', videoName: 'SubAgents', videoFile: '29-SubAgents',
     docPath: 'multi-agent/subagents', route: '/subagents',
     ideFile: `${B}/subagents.py`, startLine: 1, endLine: 60,
     extraTabs: [

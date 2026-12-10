@@ -1,25 +1,19 @@
 {
  "clip": "OAI-vue-29-SubAgents",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Sub-Agents page for OpenAI Agents on Vue, and there's something off here."
+   "text": "Okay, this is the Sub-Agents page, OpenAI Agents on Vue, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So this is the section for the delegation log, and umm, it's just two lines of text, no Vue code at all."
+   "text": "If I open the code tab, the delegation log is, uh, React code, it's not Vue."
   },
   {
    "at": "+",
-   "text": "And the log is the whole point of the page, so a Vue reader can't build it from what's here."
-  },
-  {
-   "at": "notepad",
-   "text": "So the agent side is there, but the frontend for the log just isn't on the page."
-  },
-  {
-   "at": "+",
-   "text": "Yeah, that's the issue, please take a look."
+   "text": "So please add it for Vue too. Thank you."
   }
  ],
  "page": "subagents"

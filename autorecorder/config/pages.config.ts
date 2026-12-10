@@ -14,7 +14,7 @@ export const SKIP_RECORDING: Record<string, string> = {};
 
 export const PAGES = definePages([
   {
-    id: 'quickstart', findingFlow: 'v2' /* v2 rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'quickstart', look: 'b', shape: 'doc', findingFlow: 'v2' /* v2 rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Quickstart (Vue)',
     videoName: 'Quickstart',
     docPath: '',

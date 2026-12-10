@@ -137,12 +137,12 @@
    "child": false,
    "docPath": "",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "⚠️",
    "findings": [
     1
    ],
    "notes": [
-    "Issue: only sets up BuiltInAgent, never connects an OpenAI Agents agent; callout sends readers to 'your framework's quickstart' (no link), which is this page."
+    "Issue: works, but only on the built-in agent; the OpenAI Agents setup is missing."
    ],
    "block": null,
    "links": [
@@ -164,12 +164,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "Already have an agent? Do not use BuiltInAgent",
-      "caption": "The page only sets up BuiltInAgent and says not to use it with your own agent"
-     },
-     {
-      "text": "use your framework's quickstart for the runtime wiring",
-      "caption": "It points to the framework quickstart, which is this page: no OpenAI Agents SDK wiring"
+      "text": "default: new BuiltInAgent({",
+      "caption": "Only the built-in agent; the OpenAI Agents setup is missing"
      }
     ],
     "note": [
@@ -472,12 +468,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "type ResearchState = { status?: string; draft?: string; completed?: number; total?: number };",
-      "caption": "The UI reads status/draft/completed/total"
-     },
-     {
       "text": "shared_state().update(document=document)",
-      "caption": "The agent only ever writes document"
+      "caption": "The agent writes document; the UI reads status, draft and progress"
      }
     ],
     "note": [
@@ -691,7 +683,7 @@
    "child": true,
    "docPath": "human-in-the-loop/useInterrupt",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [
     25
    ],
@@ -715,7 +707,7 @@
    "child": true,
    "docPath": "human-in-the-loop/headless",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [
     25
    ],
@@ -827,8 +819,9 @@
     "level": 1,
     "evidence": [
      {
-      "text": "On the frontend, the delegation log is a reactive render of the",
-      "caption": "The delegation-log section has no frontend code"
+      "text": "import React from \"react\";",
+      "clickTab": "Code > delegation-log.tsx",
+      "caption": "The delegation log code is React, no Vue version"
      }
     ],
     "note": [

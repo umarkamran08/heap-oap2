@@ -1,61 +1,19 @@
 {
  "clip": "OAI-vue-15-StateRendering",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's the State Rendering page for OpenAI Agents on Vue, and, umm, it doesn't work as written."
+   "text": "I'm on the State Rendering page, OpenAI Agents on Vue, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "The panel's state type here reads a status, a draft, and the completed and total counts, umm, straight from the agent state."
-  },
-  {
-   "at": "evidence#2",
-   "text": "But the agent code down here, uh, only ever writes a document into the state, nothing else, so none of those keys get set."
-  },
-  {
-   "at": "ide",
-   "text": "This is my app, the progress panel and the page component are from the doc."
-  },
-  {
-   "at": "added",
-   "text": "The imports weren't shown, so I added these."
-  },
-  {
-   "at": "added#2",
-   "text": "And this writer agent that gets wrapped, uh, the page never gives it, so I wrote it myself."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, let's try it."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking for a short draft, umm, so the panel should show the status and the draft as it goes."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, it's going."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, still working."
-  },
-  {
-   "at": "result",
-   "text": "And the panel just sits on idle, umm, the draft never shows and the bar doesn't move at all."
-  },
-  {
-   "at": "notepad",
-   "text": "So the Vue component reads status, draft, completed and total, but the agent only writes document, so nothing matches. And the page never shows the agent it wraps either."
+   "text": "So the agent here writes a document, but, uh, the Vue code on this page never reads it."
   },
   {
    "at": "+",
-   "text": "Could you have a look at this one?"
+   "text": "Please make the two match. Thank you."
   }
  ],
  "page": "state-rendering"
