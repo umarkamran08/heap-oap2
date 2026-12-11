@@ -1,54 +1,40 @@
 {
  "clip": "OAI-vue-23-SharedStateRendering",
+ "page": "shared-state-rendering",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, this is the render agent state in your app page, Vue with OpenAI Agents, and, umm, I'm flagging an issue on it."
+   "text": "I'm on the Render Agent State page, OpenAI Agents on Vue, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So the page says, umm, ask the agent to mark the prototype item as done, and the canvas should update, but there's no agent here that writes the items."
+   "text": "So this line marks an item as done when the agent changes it."
   },
   {
    "at": "ide",
-   "text": "Here's my project, the canvas code is the doc's, umm, copied straight in."
-  },
-  {
-   "at": "+",
-   "text": "And this is the little page that mounts it, uh, also from the doc."
+   "text": "This is my project, and this file has the code from the page,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Let's start it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking it to mark the prototype item done, umm, just like the page says."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's thinking."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a bit."
+   "text": "if I ask it to mark the prototype item as done, the list should change."
   },
   {
    "at": "result",
-   "text": "And the canvas doesn't change at all, uh, the prototype item stays not done, whatever the agent says back."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page only gives the Vue canvas and no agent, it just links shared state, and that agent only has set notes, so nothing ever writes the items."
+   "text": "Uh, it replies, but as you can see the list is still the same."
   },
   {
    "at": "+",
-   "text": "So please check this one when you can."
+   "text": "The page doesn't give us an agent that can change these items. So please add one. Thank you."
   }
- ],
- "page": "shared-state-rendering"
+ ]
 }
