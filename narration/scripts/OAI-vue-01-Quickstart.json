@@ -9,7 +9,7 @@
   },
   {
    "at": "evidence",
-   "text": "This snippet uses the built-in agent, uh, it's not the OpenAI Agents one."
+   "text": "So the runtime should register your OpenAI Agents agent here. But, uh, this is the built-in one. The chat works, it's just not talking to yours."
   },
   {
    "at": "+",

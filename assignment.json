@@ -165,7 +165,8 @@
     "evidence": [
      {
       "text": "default: new BuiltInAgent({",
-      "caption": "Only the built-in agent; the OpenAI Agents setup is missing"
+      "caption": "Only the built-in agent; the OpenAI Agents setup is missing",
+      "select": "default: new BuiltInAgent({"
      }
     ],
     "note": [
