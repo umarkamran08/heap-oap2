@@ -149,9 +149,9 @@
     {
      "text": null,
      "clip": "OAI-vue-01-Quickstart",
-     "loom": "https://www.loom.com/share/1ab860ee8b414c12929d09d857f6a2be",
+     "loom": "https://www.loom.com/share/e69d2054ee074c3d81f8f1c3a276f4b5",
      "narration": "narration/scripts/OAI-vue-01-Quickstart.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -165,7 +165,8 @@
     "evidence": [
      {
       "text": "default: new BuiltInAgent({",
-      "caption": "Only the built-in agent; the OpenAI Agents setup is missing"
+      "caption": "Only the built-in agent; the OpenAI Agents setup is missing",
+      "select": "default: new BuiltInAgent({"
      }
     ],
     "note": [
@@ -453,8 +454,8 @@
     {
      "text": "Issue",
      "clip": "OAI-vue-15-StateRendering",
-     "loom": "https://www.loom.com/share/a3824817f6af4d68bdc7ab97f05d02a7",
-     "filmed": "2026-12-10",
+     "loom": "https://www.loom.com/share/28709d4cc9c144d5a80aa0b6b60d6f25",
+     "filmed": "2026-12-11",
      "narration": "narration/scripts/OAI-vue-15-StateRendering.json"
     }
    ],
@@ -560,8 +561,8 @@
     {
      "text": "Render agent state in your app - Vue",
      "clip": "OAI-vue-23-SharedStateRendering",
-     "loom": "https://www.loom.com/share/be8fb88a74bf4ae69843425e63f53111",
-     "filmed": "2026-12-10",
+     "loom": "https://www.loom.com/share/1d6817a2c51b420581d650da2ffea0c0",
+     "filmed": "2026-12-11",
      "narration": "narration/scripts/OAI-vue-23-SharedStateRendering.json"
     }
    ],
@@ -575,8 +576,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "Ask the agent to mark the prototype item as done.",
-      "caption": "The canvas never changes; no agent writes items"
+      "text": ":data-done=\"item.done\"",
+      "caption": "The canvas never changes; no agent on the page writes items"
      }
     ],
     "note": [
@@ -804,8 +805,8 @@
     {
      "text": null,
      "clip": "OAI-vue-29-SubAgents",
-     "loom": "https://www.loom.com/share/848726cd530b4590a39010a9833546a8",
-     "filmed": "2026-12-10",
+     "loom": "https://www.loom.com/share/e323c50d1a1542c391260d7151fd590b",
+     "filmed": "2026-12-11",
      "narration": "narration/scripts/OAI-vue-29-SubAgents.json"
     }
    ],
