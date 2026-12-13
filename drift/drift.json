@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-09T07:32:52.552Z",
+  "checkedAt": "2026-12-13T18:15:08.102Z",
   "root": "vue/openai-agents-python",
-  "state": "drift",
+  "state": "clean",
   "unknown": [],
   "pages": [
     {
@@ -107,13 +107,7 @@
       "url": "https://docs.copilotkit.ai/vue/openai-agents-python/inspector",
       "tracked": true,
       "active": false,
-      "state": "changed",
-      "kinds": [
-        "prose"
-      ],
-      "severity": "LOW",
-      "added": 11,
-      "removed": 6
+      "state": "same"
     },
     {
       "docPath": "multi-agent/subagents",
@@ -183,14 +177,7 @@
       "url": "https://docs.copilotkit.ai/vue/openai-agents-python/webmcp",
       "tracked": true,
       "active": true,
-      "state": "changed",
-      "kinds": [
-        "code",
-        "structure"
-      ],
-      "severity": "HIGH",
-      "added": 113,
-      "removed": 127
+      "state": "same"
     }
   ],
   "sidebar": {
@@ -201,16 +188,5 @@
   "reach": [],
   "newPages": [],
   "deadLinks": [],
-  "held": [
-    {
-      "docPath": "webmcp",
-      "ids": [],
-      "reasons": [
-        "HIGH code, structure (+113 / -127)"
-      ],
-      "labels": [
-        "WebMCP"
-      ]
-    }
-  ]
+  "held": []
 }

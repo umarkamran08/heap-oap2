@@ -1,6 +1,6 @@
 {
  "root": "vue/openai-agents-python",
- "savedAt": "2026-11-18",
+ "savedAt": "2026-12-13",
  "pages": [
   {
    "url": "/vue/openai-agents-python",
@@ -43,6 +43,16 @@
    "group": "Other > Troubleshooting"
   },
   {
+   "url": "/vue/openai-agents-python/prebuilt-components/copilot-threads-drawer",
+   "name": "Threads Drawer",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/vue/openai-agents-python/headless-threads",
+   "name": "Headless Threads",
+   "group": "Basics > Threads"
+  },
+  {
    "url": "/vue/openai-agents-python/prebuilt-components",
    "name": "Prebuilt Components",
    "group": "Basics > Chat"
@@ -58,16 +68,6 @@
    "group": "Basics > Custom Look and Feel"
   },
   {
-   "url": "/vue/openai-agents-python/prebuilt-components/copilot-threads-drawer",
-   "name": "Threads Drawer",
-   "group": "Basics > Threads"
-  },
-  {
-   "url": "/vue/openai-agents-python/headless-threads",
-   "name": "Headless Threads",
-   "group": "Basics > Threads"
-  },
-  {
    "url": "/vue/openai-agents-python/generative-ui/tool-based",
    "name": "Components as Tools",
    "group": "Generative UI > Controlled"
@@ -81,11 +81,6 @@
    "url": "/vue/openai-agents-python/generative-ui/state-rendering",
    "name": "State Rendering",
    "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/vue/openai-agents-python/generative-ui/mcp-apps",
-   "name": "MCP Apps",
-   "group": "Generative UI > Open-ended"
   },
   {
    "url": "/vue/openai-agents-python/shared-state",
@@ -106,6 +101,11 @@
    "url": "/vue/openai-agents-python/shared-state/agent-readonly",
    "name": "Agent Read-Only Context",
    "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/vue/openai-agents-python/generative-ui/mcp-apps",
+   "name": "MCP Apps",
+   "group": "Generative UI > Open-ended"
   },
   {
    "url": "/vue/openai-agents-python/human-in-the-loop",
