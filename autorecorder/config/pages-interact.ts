@@ -20,7 +20,7 @@ export const PAGES_INTERACT: PageDefinition[] = [
     waitAfterPromptMs: 4000,
   },
   {
-    id: 'shared-state-rendering', look: 'b', findingFlow: 'v2' /* v2 rollout 2026-12-07, AUTORECORDER §2c */, name: 'Render agent state in your app (Vue)', videoName: 'SharedStateRendering', videoFile: '23-SharedStateRendering',
+    id: 'shared-state-rendering', look: 'b', shape: 'doc' /* AUTORECORDER §2b A, owner 2026-12-21 */, findingFlow: 'v2' /* v2 rollout 2026-12-07, AUTORECORDER §2c */, name: 'Render agent state in your app (Vue)', videoName: 'SharedStateRendering', videoFile: '23-SharedStateRendering',
     docPath: 'shared-state/rendering-in-app', route: '/shared-state-rendering',
     ideFile: `${C}/rendering/Canvas.vue`, startLine: 44, endLine: 50,
     prompt: 'Mark the prototype item as done.', // the doc's own check step (FINDINGS.md #26)

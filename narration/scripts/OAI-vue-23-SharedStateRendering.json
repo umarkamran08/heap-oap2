@@ -17,26 +17,6 @@
    "text": "And it says to just ask the agent for that. But, uh, there's no agent on this page, and the Shared State one it links to can only write notes, so nothing can change this list."
   },
   {
-   "at": "ide",
-   "text": "This is my project, and this is that same list from the page,"
-  },
-  {
-   "at": "versions",
-   "text": "and these are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I ask it to mark the prototype item as done, the list should change."
-  },
-  {
-   "at": "result",
-   "text": "Uh, it replies, but the list is still the same, the agent has no way to change it."
-  },
-  {
    "at": "+",
    "text": "So please add an agent that can change these items. Thank you."
   }
