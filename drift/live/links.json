@@ -14,8 +14,6 @@
    "/vue/openai-agents-python/shared-state/streaming"
   ],
   "/vue/openai-agents-python/prebuilt-components": [],
-  "/vue/openai-agents-python/custom-look-and-feel/slots": [],
-  "/vue/openai-agents-python/custom-look-and-feel/headless-ui": [],
   "/vue/openai-agents-python/prebuilt-components/copilot-threads-drawer": [],
   "/vue/openai-agents-python/headless-threads": [
    "/vue/openai-agents-python/intelligence/quickstart",
@@ -23,14 +21,16 @@
    "/vue/openai-agents-python/intelligence/threads-explained",
    "/vue/openai-agents-python/threads-import"
   ],
+  "/vue/openai-agents-python/custom-look-and-feel/slots": [],
+  "/vue/openai-agents-python/custom-look-and-feel/headless-ui": [],
   "/vue/openai-agents-python/generative-ui/tool-based": [],
   "/vue/openai-agents-python/generative-ui/tool-rendering": [],
   "/vue/openai-agents-python/generative-ui/state-rendering": [],
-  "/vue/openai-agents-python/generative-ui/mcp-apps": [],
   "/vue/openai-agents-python/shared-state": [],
   "/vue/openai-agents-python/shared-state/rendering-in-app": [],
   "/vue/openai-agents-python/shared-state/streaming": [],
   "/vue/openai-agents-python/shared-state/agent-readonly": [],
+  "/vue/openai-agents-python/generative-ui/mcp-apps": [],
   "/vue/openai-agents-python/human-in-the-loop": [],
   "/vue/openai-agents-python/human-in-the-loop/useInterrupt": [
    "/vue/openai-agents-python/human-in-the-loop"
@@ -60,8 +60,8 @@
   "/vue/openai-agents-python/vs-code-extension": [
    "/vue/openai-agents-python/troubleshooting/event-inspector"
   ],
+  "/vue/openai-agents-python/build-with-agents": [],
   "/vue/openai-agents-python/community-frameworks": [],
-  "/vue/openai-agents-python/telemetry": [],
-  "/vue/openai-agents-python/build-with-agents": []
+  "/vue/openai-agents-python/telemetry": []
  }
 }
