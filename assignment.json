@@ -577,7 +577,13 @@
     "evidence": [
      {
       "text": ":data-done=\"item.done\"",
-      "caption": "The canvas never changes; no agent on the page writes items"
+      "select": ":data-done=\"item.done\"",
+      "caption": "What should flip on the canvas"
+     },
+     {
+      "text": "Ask the agent to mark the prototype item as done.",
+      "select": "Ask the agent to mark the prototype item as done.",
+      "caption": "The page has no agent; the one it links to cannot change the items"
      }
     ],
     "note": [

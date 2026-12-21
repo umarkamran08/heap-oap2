@@ -19,8 +19,8 @@ PTYRUN="node $(pwd)/.qa/tools/ptyrun.cjs"
 # (cd backend && uv run --env-file .env uvicorn <module>:app --port 8132 > ../logs/backend-8132.log 2>&1) &
 
 cd my-copilot-app
-(PORT=8130 $PTYRUN ../logs/runtime-8130.log --name "npx tsx server.openai.ts" -- npx tsx server.openai.ts) &
+($PTYRUN ../logs/runtime-8130.log --name "npx tsx server.openai.ts" -- PORT=8130 npx tsx server.openai.ts) &
 ($PTYRUN ../logs/vite-5130.log --name "npm run dev" -- npm run dev) &
 # HARNESS: Vue quickstart: its own server.ts verbatim (BuiltInAgent), port 8200 -> 8135 via the doc's PORT override
-(PORT=8135 $PTYRUN ../logs/runtime-8135.log --name "npx tsx server.ts" -- npx tsx --env-file=../backend/.env server.ts) &
+($PTYRUN ../logs/runtime-8135.log --name "npx tsx server.ts" -- PORT=8135 npx tsx --env-file=../backend/.env server.ts) &
 wait

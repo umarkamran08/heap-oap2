@@ -1,0 +1,11 @@
+{
+ "text": "Uh, it replies, but the list is still the same, the agent has no way to change it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.439,
+ "file": "85468b943c0bc253b882fef007d53c71.mp3",
+ "clip": "OAI-vue-23-SharedStateRendering",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
