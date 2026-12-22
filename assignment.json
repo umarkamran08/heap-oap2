@@ -695,7 +695,7 @@
     25
    ],
    "notes": [
-    "Note: Not available for OpenAI Agents SDK (the page says \"Use useHumanInTheLoop on this framework.\")"
+    "Note: page says \"Use useHumanInTheLoop on this framework\"."
    ],
    "block": null,
    "links": [],
@@ -719,7 +719,7 @@
     25
    ],
    "notes": [
-    "Note: Not available for OpenAI Agents SDK (the page says \"Use useHumanInTheLoop on this framework.\")"
+    "Note: page says \"Use useHumanInTheLoop on this framework\"."
    ],
    "block": null,
    "links": [],
