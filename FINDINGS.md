@@ -44,6 +44,7 @@ Stack: @copilotkit/vue 1.93.1, @copilotkit/runtime 1.93.1 (npm latest, CI 2026-1
 - **#20** Shared State: agent snippets use `MODEL`, `chat_settings`, `shared_state`, `RunContextWrapper`, `json` with no imports.
 - **#21** State Streaming: `shared_state_streaming_agent` wrapped by `DocumentStreamingAgent` is never shown.
 - **#22** Governed Actions: no agent shown; `handleApproval` calls `executeSideEffect`, never defined.
+- **#27** Governed Actions: "The approval card shows the action, its reference, and its arguments", but the page's `GovernedActionCard.vue` renders only `summary` and the buttons.
 - **#23** All pages: `runtime-url="/api/copilotkit"` 404s on Vite (no proxy shown).
 - **#24** Shared State / State Streaming: the OpenAI Agents streaming sample is introduced as "The sample below is the LangChain (Python) version."; Sub-agents talks about "the Built-in Agent example" and "the LangGraph excerpt above".
 - **#25** useInterrupt / Headless interrupts: the banner now says "Use `useHumanInTheLoop` on this framework", while the HITL Overview shows a `needs_approval=True` tool ending the run "with an interrupt for that call, which `useInterrupt` renders".

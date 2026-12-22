@@ -740,10 +740,12 @@
    "reachable": "sidebar",
    "status": "✅",
    "findings": [
-    22
+    22,
+    27
    ],
    "notes": [
-    "Note: no agent or executeSideEffect shown, works with quickstart agent."
+    "Note: no agent or executeSideEffect shown, works with quickstart agent.",
+    "Note: approval card shows only the summary, not the reference or the arguments."
    ],
    "block": null,
    "links": [
