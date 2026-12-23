@@ -5,6 +5,7 @@ import { sleep } from '../core/overlays/cursor';
 import { FINDING_NOTES, writeFindingNote } from './quickstart.actions';
 import { glideClick, glideTo, visibleWithin } from '../core/glide-click';
 import { checkpoint, mark, probeText } from '../core/timeline';
+import { runWebmcpDevtoolsAction } from './webmcp-devtools';
 
 const withNote = (id: string, inner: PageActionHandler = runStandardAction): PageActionHandler =>
   async (page, config, root, ctx) => {
@@ -62,7 +63,7 @@ export const ACTIONS_INTERACT: Record<string, PageActionHandler> = {
   'shared-state': runSharedState,
   hitl: clickThrough(/Tomorrow at 09:00/, 12_000),
   'governed-actions': clickThrough('Approve and run', 12_000),
-  // webmcp: ✅ since 2026-11-20 (minor note), standard take, no Notepad.
+  webmcp: runWebmcpDevtoolsAction, // Chrome DevTools' WebMCP pane lists and runs searchOrders; no chat message
   subagents: withNote('subagents'),
   // FINDINGS.md #26: send the doc's step, then read data-done on the prototype item.
   'shared-state-rendering': withNote('shared-state-rendering', async (page, config, root, ctx) => {
