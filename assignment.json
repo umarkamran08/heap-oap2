@@ -309,8 +309,8 @@
     {
      "text": "Threads Drawer - Vue",
      "clip": "OAI-vue-06-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/63edbee4ee3e443c8f33a7d112844a03",
-     "filmed": "2026-12-21"
+     "loom": "https://www.loom.com/share/5f5598c171244318a0960159815dfb3d",
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -338,8 +338,8 @@
     {
      "text": "Headless Threads - Vue",
      "clip": "OAI-vue-07-HeadlessThreads",
-     "loom": "https://www.loom.com/share/53affe29eb8c482e99a87294d795a419",
-     "filmed": "2026-12-21"
+     "loom": "https://www.loom.com/share/38095c6946b64e3298c4a05fe37e0da3",
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -454,8 +454,8 @@
     {
      "text": "Issue",
      "clip": "OAI-vue-15-StateRendering",
-     "loom": "https://www.loom.com/share/de4ab952ff5c4ec38f5bdea07409ac3d",
-     "filmed": "2026-12-22",
+     "loom": "https://www.loom.com/share/7137a23405f74b6ab27b1edcfa7ab5d7",
+     "filmed": "2026-12-23",
      "narration": "narration/scripts/OAI-vue-15-StateRendering.json"
     }
    ],
@@ -530,8 +530,8 @@
     {
      "text": "Shared State - Vue",
      "clip": "OAI-vue-22-SharedState",
-     "loom": "https://www.loom.com/share/509c5c21ec034638a7dc89bbbda1562c",
-     "filmed": "2026-12-21"
+     "loom": "https://www.loom.com/share/2e9ace1b5160428a8e565bc040e9f1fe",
+     "filmed": "2026-12-23"
     }
    ],
    "review": {
@@ -561,8 +561,8 @@
     {
      "text": "Render agent state in your app - Vue",
      "clip": "OAI-vue-23-SharedStateRendering",
-     "loom": "https://www.loom.com/share/e8ee9001306e4525aec3583ec88ee876",
-     "filmed": "2026-12-22",
+     "loom": "https://www.loom.com/share/ee4b9e1e7c4d4b768bbf6262b71fc22e",
+     "filmed": "2026-12-23",
      "narration": "narration/scripts/OAI-vue-23-SharedStateRendering.json"
     }
    ],
@@ -781,8 +781,8 @@
     {
      "text": null,
      "clip": "OAI-vue-28-WebMcp",
-     "loom": "https://www.loom.com/share/f8ba5ca5cf6f484895d68a97b4217ea4",
-     "filmed": "2026-12-21",
+     "loom": "https://www.loom.com/share/6da89fe80e8e4711ac91961941e69a16",
+     "filmed": "2026-12-23",
      "narration": null
     }
    ],
@@ -813,8 +813,8 @@
     {
      "text": null,
      "clip": "OAI-vue-29-SubAgents",
-     "loom": "https://www.loom.com/share/646c9969a0cf4233a5e78ba6b45ebd4f",
-     "filmed": "2026-12-22",
+     "loom": "https://www.loom.com/share/671e160e1a464e89a051acf58e066621",
+     "filmed": "2026-12-23",
      "narration": "narration/scripts/OAI-vue-29-SubAgents.json"
     }
    ],
