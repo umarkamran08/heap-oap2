@@ -59,7 +59,9 @@ export const PAGES_CHAT: PageDefinition[] = [
     startLine: 1,
     endLine: 29,
     extraTabs: [{ filePath: 'my-copilot-app/src/components/chat/NewConversationButton.vue', startLine: 1, endLine: 13 }],
-    prompt: 'Hi, remember that my favourite colour is teal.',
+    prompt: 'Which colour goes well with teal? Answer in one short sentence.',
+    // The Intelligence runtime closes /run about 1 s after the send; the reply streams over the realtime channel.
+    timeouts: { runQuietMs: 60000 },
   },
   {
     id: 'headless-threads',
@@ -75,7 +77,9 @@ export const PAGES_CHAT: PageDefinition[] = [
       { filePath: 'my-copilot-app/src/pages/HeadlessThreadsApp.vue', startLine: 1, endLine: 20 },
       { filePath: RT, startLine: 33, endLine: 64 },
     ],
-    prompt: 'Hi, start a new thread about tide pools.',
+    prompt: 'Tell me about tide pools in one sentence.',
+    // The Intelligence runtime closes /run about 1 s after the send; the reply streams over the realtime channel.
+    timeouts: { runQuietMs: 60000 },
   },
   {
     id: 'agent-config', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
