@@ -9,11 +9,15 @@
   },
   {
    "at": "evidence",
-   "text": "So the agent here writes a document, but, uh, the Vue code on this page never reads it."
+   "text": "So this panel should follow the agent live, and it reads status, draft and completed."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But the agent code only writes, uh, document. The panel never reads that, so it just stays on idle."
   },
   {
    "at": "+",
-   "text": "Please make the two match. Thank you."
+   "text": "Please use the same names in both, so the agent fills status, draft and completed. Thank you."
   }
  ],
  "page": "state-rendering"

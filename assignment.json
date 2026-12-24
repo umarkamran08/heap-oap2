@@ -469,8 +469,18 @@
     "level": 1,
     "evidence": [
      {
+      "text": "status?: string; draft?: string; completed?: number",
+      "select": "status?: string; draft?: string; completed?: number",
+      "caption": "What the panel reads"
+     },
+     {
       "text": "shared_state().update(document=document)",
-      "caption": "The agent writes document; the UI reads status, draft and progress"
+      "select": "document=document",
+      "caption": "The agent only writes document",
+      "endAt": {
+       "text": "status?: string; draft?: string; completed?: number",
+       "select": "status?: string; draft?: string; completed?: number"
+      }
      }
     ],
     "note": [
